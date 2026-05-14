@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Présentation
+## Présentation
 
 **Juris-IA Maroc** est une application web interactive permettant de poser des questions juridiques en **arabe ou en français** sur le **Code Pénal Marocain**, et d'obtenir des réponses précises fondées **exclusivement sur les textes légaux officiels**.
 
@@ -12,22 +12,22 @@ L'interface bilingue (français / عربي) est conçue avec une direction RTL e
 
 ---
 
-## 🚀 Fonctionnalités
+##  Fonctionnalités
 
-- 💬 **Chat juridique interactif** avec historique de conversation en session
-- 📌 **Sidebar avec questions fréquentes** cliquables (vol, meurtre, corruption, défense légitime…)
-- 🗑️ **Réinitialisation de la conversation** en un clic
-- 🔍 **Recherche hybride** : combinaison de recherche sémantique dense (E5 multilingual) et lexicale (BM25) avec fusion RRF
-- 🤖 **Génération de réponses** via **Llama 3.3 70B** (Groq API), fondées uniquement sur le contexte légal fourni
-- 📚 **Reranking cross-encoder** (BGE-reranker-v2-m3) pour maximiser la pertinence des articles retournés
-- 🕌 **Normalisation arabe avancée** : gestion des diacritiques, hamza, tatweel, préfixes arabes
-- 🔗 **Expansion de requêtes** par synonymes juridiques marocains (ex : `الحدث` ↔ `القاصر`)
-- 📄 **Affichage structuré** des articles avec hiérarchie (كتاب / جزء / باب / فرع) et badge de pertinence coloré
-- 🎨 **Design RTL professionnel** avec polices arabes (Noto Sans Arabic + Playfair Display)
+-  **Chat juridique interactif** avec historique de conversation en session
+-  **Sidebar avec questions fréquentes** cliquables (vol, meurtre, corruption, défense légitime…)
+-  **Réinitialisation de la conversation** en un clic
+-  **Recherche hybride** : combinaison de recherche sémantique dense (E5 multilingual) et lexicale (BM25) avec fusion RRF
+-  **Génération de réponses** via **Llama 3.3 70B** (Groq API), fondées uniquement sur le contexte légal fourni
+-  **Reranking cross-encoder** (BGE-reranker-v2-m3) pour maximiser la pertinence des articles retournés
+-  **Normalisation arabe avancée** : gestion des diacritiques, hamza, tatweel, préfixes arabes
+-  **Expansion de requêtes** par synonymes juridiques marocains (ex : `الحدث` ↔ `القاصر`)
+-  **Affichage structuré** des articles avec hiérarchie (كتاب / جزء / باب / فرع) et badge de pertinence coloré
+-  **Design RTL professionnel** avec polices arabes (Noto Sans Arabic + Playfair Display)
 
 ---
 
-## 🗂️ Structure du projet
+##  Structure du projet
 
 ```
 juris-ia-maroc/
@@ -47,7 +47,7 @@ juris-ia-maroc/
 
 ---
 
-## 🧠 Architecture technique
+##  Architecture technique
 
 ```
 Question utilisateur (chat input ou bouton sidebar)
@@ -81,7 +81,7 @@ Question utilisateur (chat input ou bouton sidebar)
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Prérequis
 
@@ -133,7 +133,6 @@ Puis exportez votre clé dans le terminal avant de lancer :
 export GROQ_API_KEY="votre_clé_groq_ici"
 ```
 
-> ⚠️ **Ne commitez jamais votre clé API dans le dépôt.** Ajoutez un fichier `.env` à votre `.gitignore`.
 
 ### 4. Lancer l'application
 
@@ -145,7 +144,7 @@ L'application sera accessible sur `http://localhost:8501`
 
 ---
 
-## 📊 Pipeline de traitement du PDF
+## Pipeline de traitement du PDF
 
 Pour re-générer les chunks à partir du PDF source :
 
